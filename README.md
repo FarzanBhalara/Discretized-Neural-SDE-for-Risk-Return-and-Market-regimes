@@ -334,14 +334,7 @@ The project is weaker in:
 ---
 
 ## Future Work
-
-Possible future improvements include:
-
-- extending from a common scalar lambda to richer multi-factor formulations
-- improving downside sensitivity in mu estimation
-- testing on broader universes beyond NIFTY 50
-- comparing against stronger market-premium baselines
-- exploring more faithful continuous-time Neural SDE implementations
+Future work can extend this framework towards more robust and scalable modelling of financial markets. Potential directions include incorporating additional market regimes and macroeconomic variables to capture changing market conditions, extending the framework to a larger and more diverse set of financial assets, and exploring adaptive neural architectures for improved estimation of expected returns and volatility. Further research could also investigate the integration of transaction costs, portfolio constraints, and real-world market frictions to evaluate the practical applicability of the estimated market price of risk. Finally, comparing the framework against traditional stochastic models and other machine learning approaches across different market conditions could provide deeper insights into its predictive performance, stability, and generalizability.
 
 ---
 
